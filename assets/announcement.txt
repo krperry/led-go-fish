@@ -1,0 +1,4 @@
+Welcome to LED Go Fish! Do you have any sevens? If not, I go fishing. Collect
+all four of a kind.
+
+Any threes?
